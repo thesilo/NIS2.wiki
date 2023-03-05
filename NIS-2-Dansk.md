@@ -13,6 +13,9 @@
 ## Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici
 [Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e3313-80-1) 
 
+# 3. parts ressourcer
 
-(ENISA) Minimum Security Measures for Operators of Essentials Services
+### Foranstaltninger til cybersikkerhedsrisici (efterlevelse af Artikel 21
+
+**(ENISA) Minimum Security Measures for Operators of Essentials Services**
 [(ENISA) Minimum Security Measures for Operators of Essentials Services](https://www.enisa.europa.eu/topics/cybersecurity-policy/nis-directive-new/minimum-security-measures-for-operators-of-essentials-services) 

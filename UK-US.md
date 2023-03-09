@@ -1,13 +1,13 @@
 NIS2 Directive
 
-[https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e40-80-1](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
+[NIS 2 Legal text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
 
 Hvem er omfattet?
-NIS2 Appendix 1 (Essential entities - EE)
+NIS2 Annex 1 (Essential entities - EE)
 
 [https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e32-143-1](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
 
-NIS2 Appendix 2 (Important Entities - IE)
+NIS2 Annex 2 (Important Entities - IE)
 
 [https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e32-148-1](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
 

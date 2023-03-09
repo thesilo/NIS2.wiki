@@ -11,14 +11,16 @@ NIS2 Annex 2 (Important Entities - IE)
 
 [https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e32-148-1](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
 
-Definition af mikro-, små- og mellemstore virksomheder (hvem er undtaget)
+Definition of micro, small and medium-sized enterprises (who is exempt)
+[Definition of micro, small and medium-sized enterprises ](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003H0361&from=EN)
 
-[Definition af mikro-, små- og mellemstore virksomheder (hvem er undtaget)](https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32003H0361)
-Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici
 
-[Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e3313-80-1)
+Article 21 Cybersecurity risk-management measures
+
+[Article 21 Cybersecurity risk-management measures](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e3313-80-1)
+
 3. parts ressourcer
-Foranstaltninger til cybersikkerhedsrisici (efterlevelse af Artikel 21)
+Cybersecurity risk-management measures (Article 21 compliance)
 
 (ENISA) Minimum Security Measures for Operators of Essentials Services
 

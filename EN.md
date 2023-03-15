@@ -28,5 +28,9 @@
 ### 3rd party ressources
 
 #### (ENISA) Minimum Security Measures for Operators of Essentials Services
-
 (https://www.enisa.europa.eu/topics/cybersecurity-policy/nis-directive-new/minimum-security-measures-for-operators-of-essentials-services)
+
+#### NIST CSF to SP-800-53 controls mapping
+[csf_subcategories_-_sp_800_53_mapping.xlsx](https://github.com/thesilo/NIS2/files/10981449/csf_subcategories_-_sp_800_53_mapping.xlsx)
+
+ 

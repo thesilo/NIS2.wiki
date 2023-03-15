@@ -15,7 +15,7 @@
 #### Definition of micro, small and medium-sized enterprises (who is exempt)
 (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003H0361&from=EN)
 
-### Article 21: Cybersecurity risk-management measures
+#### Article 21: Cybersecurity risk-management measures
 (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e3313-80-1)
 
 ### Standards & frameworks

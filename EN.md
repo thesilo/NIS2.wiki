@@ -23,8 +23,7 @@
 #### NIST CSF
 (https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf)
 
-#### SP 800-53 Security and Privacy Controls for
-Information Systems and Organizations
+#### SP 800-53 Security and Privacy Controls for Information Systems and Organizations
 (https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
 ### 3rd party ressources

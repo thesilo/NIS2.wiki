@@ -1,4 +1,4 @@
-
+# NIS 2 Directive Legal text
 [NIS 2 Legal text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555&from=EN)
 
 

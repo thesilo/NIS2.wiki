@@ -13,7 +13,7 @@
 
 ### Nærmere definition af Fremstilling jf. bilag 2
 
-#### Fremstilling af computere og elektroniske og optiske produkter (hovedafdeling C, hovedgruppe 26, i NACE rev. 2)
+#### (b) Fremstilling af computere og elektroniske og optiske produkter (hovedafdeling C, hovedgruppe 26, i NACE rev. 2)
 
 * Manufacture of computer, electronic and optical products
 * Manufacture of electronic components and boards
@@ -29,7 +29,7 @@
 
 https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF 
 
-#### Fremstilling af elektrisk udstyr (hovedafdeling C, hovedgruppe 27, i NACE rev. 2)
+#### (c) Fremstilling af elektrisk udstyr (hovedafdeling C, hovedgruppe 27, i NACE rev. 2)
 
 * Manufacture of electrical equipment
 * Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus
@@ -50,7 +50,7 @@ https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 
 https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 
-#### Fremstilling af maskiner og udstyr i.a.n. (hovedafdeling C, hovedgruppe 28, i NACE rev. 2)
+#### (d) Fremstilling af maskiner og udstyr i.a.n. (hovedafdeling C, hovedgruppe 28, i NACE rev. 2)
 * Manufacture of machineryand equipment n.e.c.
 * Manufacture of general — purpose machinery
 * Manufacture of engines and turbines, except aircraft, vehicle and cycle engines 2811
@@ -81,7 +81,7 @@ https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 
 https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 
-#### Fremstilling af motorkøretøjer, påhængsvogne og sættevogne ( hovedafdeling C, hovedgruppe 29, i NACE rev. 2)
+#### (e) Fremstilling af motorkøretøjer, påhængsvogne og sættevogne ( hovedafdeling C, hovedgruppe 29, i NACE rev. 2)
 
 * Manufacture of motor vehicles, trailers and semi-trailers
 * Manufacture of motor vehicles
@@ -93,6 +93,27 @@ https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 * Manufacture of other parts and accessories for motor vehicles
 
 https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
+
+#### (f) Fremstilling af andre transportmidler
+
+* Manufacture of other transport equipment
+* Building of ships and boats
+* Building of ships and floating structures 3011
+* Building of pleasure and sporting boats 3012
+* Manufacture of railway locomotives and rolling stock
+* Manufacture of railway locomotives and rolling stock 3020
+* Manufacture of air and spacecraft and related machinery
+* Manufacture of air and spacecraft and related machinery 3030
+* Manufacture of militaryfighting vehicles
+* Manufacture of militaryfighting vehicles 3040
+* Manufacture of transport equipment n.e.c.
+* Manufacture of motorcycles 3091
+* Manufacture of bicycles and invalid carriages 3092
+* Manufacture of other transport equipment n.e.c. 
+
+https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
+
+
 
 ### Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici
 [Artikel 21 Foranstaltninger til styring af cybersikkerhedsrisici](https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32022L2555&from=EN#d1e3313-80-1) 
